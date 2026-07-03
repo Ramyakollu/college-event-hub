@@ -1,0 +1,35 @@
+.categories{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:40px;
+
+}
+
+.categories button{
+
+padding:12px 22px;
+
+border-radius:30px;
+
+border:1px solid #dbe4ee;
+
+background:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.categories button:hover{
+
+background:#4F46E5;
+
+color:white;
+
+}
